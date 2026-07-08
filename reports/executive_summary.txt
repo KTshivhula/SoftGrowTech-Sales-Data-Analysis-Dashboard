@@ -1,0 +1,37 @@
+
+========================================
+   EXECUTIVE SUMMARY – SALES DASHBOARD
+========================================
+
+1. OVERALL PERFORMANCE
+   • Total Revenue:   $2,297,201
+   • Total Profit:    $286,397
+   • Profit Margin:   12.5%
+   • Average Order Value: $459
+   • Total Orders:    5,009
+
+2. KEY INSIGHTS FROM CHARTS
+   • SEASONALITY: Sales consistently spike in Q4 – the business is highly seasonal.
+   • REVENUE LEADERS: Phones, Chairs, and Storage are the top revenue drivers.
+   • HIDDEN LOSS: Tables and Bookcases together lose over $21K, despite Tables being a top seller.
+   • ROOT CAUSE: Tables losses are driven almost entirely by discounts above 20% (combined loss of $-30,698).
+   • REGIONAL PERFORMANCE: The West region drives 31.6% of total sales, outperforming all others.
+
+3. RECOMMENDED ACTIONS
+   • Prepare inventory and staffing well ahead of Q4 to capitalise on seasonal spikes.
+   • Ensure reliable stock levels for Phones, Chairs, and Storage; consider targeted marketing for these categories.
+   • Cap discounts on Tables at 20% to turn the sub‑category profitable (potential recovery of over $30,698).
+   • Investigate what makes the West region successful and apply those learnings to other regions.
+
+4. SUPPORTING VISUALISATIONS
+   The five charts below (saved in the /charts folder) underpin these insights:
+   • 01_monthly_sales_trend.png
+   • 02_top_subcategories_sales.png
+   • 03_profit_by_subcategory.png
+   • 04_tables_discount_vs_profit.png
+   • 05_sales_by_region.png
+
+5. COMPILER
+   Khoro Avhavhoni Tshivhula
+
+========================================

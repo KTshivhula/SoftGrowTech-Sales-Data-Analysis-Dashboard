@@ -1,0 +1,15 @@
+============================================================
+SALES DASHBOARD - KPI SUMMARY
+============================================================
+
+Total Revenue                 : $2,297,200.86
+Total Orders                  :        5,009
+Total Customers               :          793
+Total Products                :        1,862
+Average Order Value           : $      458.61
+Average Profit per Order      : $       28.66
+Total Profit                  : $  286,397.02
+Overall Profit Margin         :        12.47%
+
+============================================================
+Report Generated: 2026-07-08 20:27:16

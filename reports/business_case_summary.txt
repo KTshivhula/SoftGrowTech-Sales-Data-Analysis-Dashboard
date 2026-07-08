@@ -1,0 +1,8 @@
+
+## Business Case Summary
+
+- **Seasonality:** Sales consistently peak every Q4 — inventory and staffing should be planned ahead of this surge rather than treated as a surprise each year.
+- **Revenue leaders:** Phones, Chairs, and Storage are the top revenue drivers and deserve reliable stock levels and prioritized marketing spend.
+- **Hidden loss-maker:** Tables and Bookcases together lose over $21K despite Tables ranking among the top sellers by revenue — proof that "sells well" and "makes money" are not the same thing.
+- **Root cause & recommendation:** The Tables loss is driven almost entirely by orders discounted above 20% (a combined $30.7K loss) — more than the sub-category's total deficit. **Capping discounts on Tables at 20% would likely turn the sub-category profitable.**
+- **Regional insight:** The West region drives 31.6% of all sales — a strong candidate for a case study on what's working, to see if it can be replicated in other regions.
